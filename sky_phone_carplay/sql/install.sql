@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS `sky_phone_carplay` (
+    `plate` VARCHAR(16) NOT NULL PRIMARY KEY,
+    `installed_by` VARCHAR(80) NOT NULL,
+    `installed_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;

@@ -1,0 +1,38 @@
+@import '@fontsource/dm-sans/latin-400.css';
+@import '@fontsource/dm-sans/latin-500.css';
+@import '@fontsource/dm-sans/latin-600.css';
+@import '@fontsource/dm-sans/latin-700.css';
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #f6f7fa;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+}
+body.preview {
+  background: radial-gradient(ellipse at 50% 40%, #314153, #10151e 75%);
+}
+button,
+input {
+  font: inherit;
+}
+button:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #78b4ff;
+  outline-offset: 3px;
+}
+
+.cp-audio-host {
+  position: fixed;
+  left: -10000px;
+  pointer-events: none;
+}
